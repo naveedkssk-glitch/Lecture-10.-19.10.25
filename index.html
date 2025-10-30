@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button onclick="sayHello()">Click me and check</button>
+    <form onsubmit="calculatePercentage(); return false">
+        <input type="number" name="obtMarks" id="obtMarks" placeholder="Enter obtMarks">
+        <input type="number" name="totalMarks" id="totalMarks" placeholder="Enter totalMarks">
+        <button type="submit">Calculate</button>
+    </form>
+    <div id="result"></div>
+
+    <script>
+        function sayHello() {
+            document.write("Hi naveed")
+        }
+
+        function calculatePercentage() {
+            const obtMarksRef = document.getElementById("obtMarks")
+            const totalMarksRef = document.getElementById("totalMarks")
+
+            const obtMarks = obtMarksRef.value
+            const totalMarks = totalMarksRef.value
+            const obtNumber = Number(obtMarks)
+            const totalNumber = Number(totalMarks)
+
+            const percentage = obtNumber/totalNumber*100
+            console.log(percentage)
+
+            const resultDiv= document.getElementById("result")
+            resultDiv.innerText= `Your percentage is ${percentage}`
+
+        }
+    </script>
+
+</body>
+
+
+
+</html>
